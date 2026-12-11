@@ -2,7 +2,7 @@
 
 A prototype Student Information System (SIS) built to demonstrate the operational workflows in school systems.
 
-**Live demo:** [deployed URL coming]
+**Live demo:** https://selemogo-sis.vercel.app/ 
 
 ## What it does
 
