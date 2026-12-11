@@ -1,6 +1,6 @@
 # Selemogo Student Information System (SIS)
 
-A prototype Student Information System (SIS) built to demonstrate the operational workflows described in Granjo's Graduate Internship JD.
+A prototype Student Information System (SIS) built to demonstrate the operational workflows in school systems.
 
 **Live demo:** [deployed URL coming]
 
@@ -23,14 +23,10 @@ A prototype Student Information System (SIS) built to demonstrate the operationa
 - JWT sessions via jose and bcryptjs
 - Tailwind CSS v4
 
-## About the data
-
-The 74 programmes in the seed data are from Granjo's public course catalogue. They are used here as demo data only.
 
 ## Disclaimer
 
-This is an independent prototype built for a portfolio/application context. Not affiliated with, endorsed by, or an official product of Granjo. The Granjo name and course catalogue are referenced as public information.
-
+This is an independent prototype built for a portfolio/application context. Not affiliated with any company or school.
 ## Local setup
 
 ```bash
